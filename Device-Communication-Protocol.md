@@ -1,6 +1,7 @@
 ## General Communication Information
 
 The **communcation protocol** for the devices is relatively simple, and operates entirely over HTTP.
+
 ![Bee Update Cycle](http://beebithive.com/images/diagrams/updateCycle.svg)
 
 The protocol can support any version of HTTP supported by the [LibCURL library](https://curl.haxx.se/libcurl/). There is one API endpoint of the device that is responsible for updating and collecting data from the devices.
