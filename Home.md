@@ -1,6 +1,6 @@
 # BeeBit Web Component
 
-The **BeeBit Web Component** is geared as an example as to how device-server interaction would take place in a situation where the devices needed to have a singular location where data is stored and indexed. The following pages will serve as a guide as to how the web component works, in addition to the documentation of the structure of the project as a whole. **Note: ** This documentation serves mostly as a technical documentation. If you are wishing for a more user-facing documentation, this would be provided with a practical demonstration of the system in action.
+The **BeeBit Web Component** is geared as an example as to how device-server interaction would take place in a situation where the devices needed to have a singular location where data is stored and indexed. The following pages will serve as a guide as to how the web component works, in addition to the documentation of the structure of the project as a whole. **Note:** This documentation serves mostly as a technical documentation. If you are wishing for a more user-facing documentation, this would be provided with a practical demonstration of the system in action.
 
 ## Chapters
 
