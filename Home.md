@@ -12,5 +12,5 @@ The **BeeBit Web Component** is geared as an example as to how device-server int
 
 [Configuration Variables](https://github.com/DieselFuel147/beebit-web/wiki/Configuration-Variables) - What all the configuration variables available to the device mean
 
-[Example Additions](#) - Here we document some proposed additions we did not end up adding to the system. We have documented how we would have gone about adding these features for future reference in this page.
+[Example Additions](https://github.com/DieselFuel147/beebit-web/wiki/Example-Additions) - Here we document some proposed additions we did not end up adding to the system. We have documented how we would have gone about adding these features for future reference in this page.
 
