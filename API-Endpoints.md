@@ -13,7 +13,11 @@ When using the current NodeJS processing server with other front-end user interf
 | **/bee/status/total** | Total detections for all devices of logged in user | None | **JSON Response** <br> ```{ 'count': 27 }``` |
 | **/bee/stats/:endDate/:days** | Get stats for all user devices starting on the endDate - days and ending on the endDate| **endDate:** Date to end stats <br> **days:** Days before the endDate to start the stats | See 'JSON Responses' section |
 | **/bee/boxes/counts/:deviceId/:rtime** | Gets the tracker count for each tracking box | **deviceId:** UUID of the device to get counts <br> **rtime:** Recorded time to get counts for | See 'JSON Responses' section |
-| **/bee/status** | Get status of all devices for the current user | None | See 'JSON Responses' section |
+| **/bee/boxes/set/:deviceId** | Sets boxes for a device | **deviceId:** Device UUID | 200 Response |
+| **/bee/boxes/get/:deviceId** | Gets boxes for a device | **deviceId:** Device UUID  | See 'JSON Responses' section |
+| **/bee/img/fetch/:deviceId** | Fetch the latest image for a device | **deviceId:** Device UUID  | See 'JSON Responses' section |
+| **/bee/img/request/:deviceId** | Request an update for a device captured image | **deviceId:** Device UUID  | 200 Response |
+| **/bee/:deviceId/config/:json** | Configure a device's json | **deviceId:** Device UUID <br> **json:** JSON Containing new config values | See [here](#) for further information. |
 
 ## JSON Responses
 
@@ -56,3 +60,7 @@ Longer JSON Response strings that do not fit in the markdown table.
   }
 ]
 ```
+
+## /bee/boxes/get/:deviceId
+
+## /bee/img/fetch/:deviceId
