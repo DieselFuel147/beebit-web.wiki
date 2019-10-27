@@ -10,7 +10,7 @@ The **BeeBit Web Component** is geared as an example as to how device-server int
 
 [API Endpoints](https://github.com/DieselFuel147/beebit-web/wiki/API-Endpoints) - The places that client-side javascript, and the bees themselves, communicate with.
 
-[Configuration Variables](#) - What all the configuration variables available to the device mean
+[Configuration Variables](https://github.com/DieselFuel147/beebit-web/wiki/Configuration-Variables) - What all the configuration variables available to the device mean
 
 [Example Additions](#) - Here we document some proposed additions we did not end up adding to the system. We have documented how we would have gone about adding these features for future reference in this page.
 
