@@ -11,4 +11,48 @@ When using the current NodeJS processing server with other front-end user interf
 | **/bee/avg/day/:day** | Get the average detection for all devices (total) on a specific day | **day:** Given in YYYY-mm-dd format | **JSON Response** <br> ```{ 'day':1572169623, 'average': 27.65 }``` |
 | **/bee/avg/week/:day** | Get the average detection for all devices (total) for a week before the given day | **day:** Given in YYYY-mm-dd format | **JSON Response** <br> ```{ 'endDate':1572169623, 'average': 27.65 }``` |
 | **/bee/status/total** | Total detections for all devices of logged in user | None | **JSON Response** <br> ```{ 'count': 27 }``` |
-| **/bee/status** | Get status of all devices for the current user | None | **JSON Response** <br> ```{ 'endDate':1572169623, 'average': 27.65 }``` |
+| **/bee/stats/:endDate/:days** | Get stats for all user devices starting on the endDate - days and ending on the endDate| **endDate:** Date to end stats <br> **days:** Days before the endDate to start the stats | See 'JSON Responses' section |
+| **/bee/boxes/counts/:deviceId/:rtime** | Gets the tracker count for each tracking box | **deviceId:** UUID of the device to get counts <br> **rtime:** Recorded time to get counts for | See 'JSON Responses' section |
+| **/bee/status** | Get status of all devices for the current user | None | See 'JSON Responses' section |
+
+## JSON Responses
+
+Longer JSON Response strings that do not fit in the markdown table.
+
+### /bee/status
+```json
+[
+  {
+    "username": "user",
+    "uuid": "0dba...",
+    "description": "Living Room",
+    "reg_date": "2019-0-21",
+    "time": 1572169623,
+    "people": 20,
+    "status": "Good"
+  }
+]
+```
+
+### /bee/stats/:endDate/:days
+```json
+[
+  {
+    "uuid": "aadf3v...",
+    "description": "Living Room",
+    "average": 27.5,
+    "max": 54
+  }
+]
+```
+
+## /bee/boxes/counts/:deviceId/:rtime
+
+```json
+[
+  {
+    "name": "Entrance",
+    "count": 5
+  }
+]
+```
