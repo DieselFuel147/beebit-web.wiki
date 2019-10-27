@@ -8,7 +8,7 @@ The **BeeBit Web Component** is geared as an example as to how device-server int
 
 [Device Communication Protocol](https://github.com/DieselFuel147/beebit-web/wiki/Device-Communication-Protocol) - How the devices connect and communicate with the server and what mechanisms they take to ensure data integrity.
 
-[API Endpoints](#) - The places that client-side javascript, and the bees themselves, communicate with.
+[API Endpoints](https://github.com/DieselFuel147/beebit-web/wiki/API-Endpoints) - The places that client-side javascript, and the bees themselves, communicate with.
 
 [Configuration Variables](#) - What all the configuration variables available to the device mean
 
