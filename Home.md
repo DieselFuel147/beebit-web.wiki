@@ -10,8 +10,6 @@ The **BeeBit Web Component** is geared as an example as to how device-server int
 
 [API Endpoints](#) - The places that client-side javascript, and the bees themselves, communicate with.
 
-[Server Architecture](#) - How we imagine the server would be set up to accept incoming messages. (**NOTE:** There is an example web-server with the proposed architecture set up to be used [here](http://app.beebithive.com)).
-
 [Configuration Variables](#) - What all the configuration variables available to the device mean
 
 [Example Additions](#) - Here we document some proposed additions we did not end up adding to the system. We have documented how we would have gone about adding these features for future reference in this page.
