@@ -24,6 +24,7 @@ When using the current NodeJS processing server with other front-end user interf
 Longer JSON Response strings that do not fit in the markdown table.
 
 ### /bee/status
+An array of all the devices owned by the current user and their current detection status.
 ```json
 [
   {
@@ -39,6 +40,7 @@ Longer JSON Response strings that do not fit in the markdown table.
 ```
 
 ### /bee/stats/:endDate/:days
+An array of every device owned by the current user and their statistics, starting and ending on the given day.
 ```json
 [
   {
@@ -51,7 +53,7 @@ Longer JSON Response strings that do not fit in the markdown table.
 ```
 
 ## /bee/boxes/counts/:deviceId/:rtime
-
+The box names, and their tracker count, for a given detection identified by a unique time.
 ```json
 [
   {
@@ -62,7 +64,7 @@ Longer JSON Response strings that do not fit in the markdown table.
 ```
 
 ## /bee/boxes/get/:deviceId
-
+The boxes present in the frame for a particular device, configured on the 'Configure Boxes' page.
 ```json
 [
   {
@@ -76,7 +78,7 @@ Longer JSON Response strings that do not fit in the markdown table.
 ```
 
 ## /bee/img/fetch/:deviceId
-
+A JPEG-encoded base64 string representing an image that can be placed on a HTML page.
 ```json
 {
   "image": "ndaUYmndwoXCM...",
