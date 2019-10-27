@@ -63,4 +63,23 @@ Longer JSON Response strings that do not fit in the markdown table.
 
 ## /bee/boxes/get/:deviceId
 
+```json
+[
+  {
+    "name": "Box #1",
+    "x": 0,
+    "y": 0,
+    "width": 1,
+    "height": 1
+  }
+]
+```
+
 ## /bee/img/fetch/:deviceId
+
+```json
+{
+  "image": "ndaUYmndwoXCM...",
+  "rtime": 239481205
+}
+```
